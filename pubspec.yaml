@@ -1,0 +1,43 @@
+name: swiggy_ui_new
+description: A Swiggy UI clone built with Flutter.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_rating_bar: ^4.0.0
+  card_swiper: ^1.0.4
+  google_fonts: ^6.1.0
+  shimmer: ^2.0.0
+
+  # Add your old dependencies here from the old pubspec.yaml
+  # For example:
+  # carousel_slider: ^4.0.0
+  # smooth_page_indicator: ^1.0.0
+  # etc.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Add your assets here
+  assets:
+    - assets/
+    - assets/images/
+    - assets/icons/
+    # Add more asset paths as needed
+
+  # If you have custom fonts, add them here
+  # fonts:
+  #   - family: YourFont
+  #     fonts:
+  #       - asset: assets/fonts/YourFont-Regular.ttf

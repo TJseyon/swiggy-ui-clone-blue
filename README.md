@@ -1,13 +1,11 @@
-# 🍔 Swiggy UI Clone - Flutter
+# 🍔 Swiggy UI Clone - Modern Food Delivery Application
 
-A beautiful, responsive food delivery app UI clone built with Flutter, featuring modern design patterns and smooth animations.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Now-blue)](https://tjseyon.github.io/swiggy-ui-clone-blue/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black)](https://github.com/TJseyon/swiggy-ui-clone-blue)
 
-## 🚀 Live Demo
+**🚀 [Try Live Demo Here](https://tjseyon.github.io/swiggy-ui-clone-blue/)**
 
-**Try it now:** [Live Web App](https://your-username.github.io/swiggy-ui-clone/)
-
-**Download Android:** [APK Download](link-to-apk)
-
+A meticulously crafted food delivery application UI built with Flutter...
 ## ✨ Features
 
 - 🎨 Modern UI with light blue theme

@@ -41,21 +41,6 @@ A meticulously crafted food delivery application UI built with Flutter...
 - Android Studio / VS Code
 - Dart SDK
 
-### Installation
-
-\`\`\`bash
-# Clone the repository
-git clone https://github.com/your-username/swiggy-ui-clone.git
-
-# Navigate to project
-cd swiggy-ui-clone
-
-# Install dependencies
-flutter pub get
-
-# Run the app
-flutter run
-\`\`\`
 
 ## 🏗️ Project Structure
 
@@ -71,11 +56,6 @@ lib/
 └── utils/          # Helper functions
 \`\`\`
 
-## 🎨 Theme Customization
-
-The app uses a modern light blue theme. Colors can be customized in:
-- `lib/shared/app_theme.dart`
-- `lib/utils/app_colors.dart`
 
 ## 📝 License
 
@@ -83,71 +63,8 @@ This project is open source and available under the MIT License.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Seyon Gaikwad**
 - GitHub: [@your-username](https://github.com/your-username)
 - LinkedIn: [Your Profile](https://linkedin.com/in/your-profile)
-- Portfolio: [yourwebsite.com](https://yourwebsite.com)
 
-## 🙏 Acknowledgments
 
-- UI Design inspired by Swiggy
-- Icons from Material Design Icons
-- Fonts from Google Fonts
-```
-
----
-
-## Take Screenshots for README 📸
-
-1. Run your app on emulator
-2. Navigate to each screen
-3. Take screenshots (use Android Studio's camera icon)
-4. Create a `screenshots` folder in your project
-5. Add images to README
-
----
-
-## Record a Demo Video 🎥
-
-**Best tools:**
-- **Loom** (free, easy) - https://loom.com
-- **OBS Studio** (professional)
-- **Android Studio Screen Recording**
-
-**What to show (30-60 seconds):**
-1. Home screen with restaurants
-2. Scroll through categories
-3. Click on a restaurant
-4. Add items to cart
-5. View cart
-6. Show responsive design (if web)
-
-Upload to:
-- YouTube (unlisted)
-- Loom
-- Your portfolio website
-
----
-
-## Add to Your Resume 📋
-
-### Format 1: Simple
-```
-SWIGGY UI CLONE | Flutter, Dart
-[Live Demo] [GitHub] [Video]
-- Built a responsive food delivery app UI with 15+ screens
-- Implemented custom themes and animations
-- Deployed on web and Android platforms
-```
-
-### Format 2: Detailed
-```
-SWIGGY UI CLONE - Food Delivery App UI
-Tech Stack: Flutter, Dart, Material Design, Firebase Hosting
-🔗 Live: your-link.web.app | 💻 Code: github.com/...
-
-- Developed a pixel-perfect, responsive food delivery UI clone
-- Implemented 15+ screens with custom animations and transitions
-- Built reusable widget library and modern theme system
-- Deployed on multiple platforms (Web, Android)
-- Achieved smooth 60 FPS performance
